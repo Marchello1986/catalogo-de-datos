@@ -460,6 +460,29 @@
       ]
     ]
   },
+  "10103PH=3161": {
+    "descripcion": "BIELETA ANTIPAR 208 Y 2008.",
+    "originales": [
+      "9811898780",
+      "9802186880"
+    ],
+    "rubro": "SOPMOTOR",
+    "rubro_titulo": "SOPORTES DE MOTOR Y CAJA",
+    "vinculos": [
+      [
+        "PEUGEOT",
+        "2008"
+      ],
+      [
+        "PEUGEOT",
+        "208"
+      ],
+      [
+        "CITROEN",
+        "C3"
+      ]
+    ]
+  },
   "10103RG": {
     "descripcion": "Bieleta antipar C3 1.6 16V naftero ó diesel",
     "originales": [
@@ -3616,6 +3639,34 @@
       ]
     ]
   },
+  "1225RG": {
+    "descripcion": "SOPORTE DE MOTOR (LADO IZQUIERDO) KA 2016 EN ADELANTE",
+    "originales": [
+      "J7BG-7M121-AC"
+    ],
+    "rubro": "SOPMOTOR",
+    "rubro_titulo": "SOPORTES DE MOTOR Y CAJA",
+    "vinculos": [
+      [
+        "FORD",
+        "KA"
+      ]
+    ]
+  },
+  "1226RG": {
+    "descripcion": "SOPORTE DE MOTOR (LADO DER)  ECOSPORT KINETIK 1.5 DRAGON",
+    "originales": [
+      "GN1Z-6038-J"
+    ],
+    "rubro": "SOPMOTOR",
+    "rubro_titulo": "SOPORTES DE MOTOR Y CAJA",
+    "vinculos": [
+      [
+        "FORD",
+        "ECOSPORT"
+      ]
+    ]
+  },
   "13000RG": {
     "descripcion": "Soporte trasero de motor Civic años 1992 a 2000 y CRV años 1997 a 2001",
     "originales": [
@@ -6244,6 +6295,20 @@
       ]
     ]
   },
+  "2220PH": {
+    "descripcion": "SOPORTE DE MOTOR (LADO IZQUIERDO) TORO 2.0 4X4 CAJA MANUAL",
+    "originales": [
+      "520.04.316"
+    ],
+    "rubro": "SOPMOTOR",
+    "rubro_titulo": "SOPORTES DE MOTOR Y CAJA",
+    "vinculos": [
+      [
+        "FORD",
+        "ECOSPORT"
+      ]
+    ]
+  },
   "2220RG": {
     "descripcion": "Soporte de motor (lado izquierdo) Toro 2.0 4×4 (caja manual).",
     "originales": [
@@ -7085,6 +7150,18 @@
         "PEUGEOT",
         "504"
       ],
+      [
+        "PEUGEOT",
+        "404"
+      ]
+    ]
+  },
+  "3104SA": {
+    "descripcion": "SOPORTE DE CAJA DE VELOCIDADES PEUGEOT 404/504 DIE.",
+    "originales": [],
+    "rubro": "SOPMOTOR",
+    "rubro_titulo": "SOPORTES DE MOTOR Y CAJA",
+    "vinculos": [
       [
         "PEUGEOT",
         "404"
@@ -13247,6 +13324,64 @@
       [
         "CHEVROLET",
         "Cruze"
+      ]
+    ]
+  },
+  "7201RG": {
+    "descripcion": "SOPORTE DE MOTOR (LADO IZQUIERDO) CRUZE 1.8 CAJA MANUAL",
+    "originales": [
+      "13248605"
+    ],
+    "rubro": "SOPCABINA",
+    "rubro_titulo": "SOPORTES DE CABINA",
+    "vinculos": [
+      [
+        "CHEVROLET",
+        "CRUZE"
+      ]
+    ]
+  },
+  "7202RG": {
+    "descripcion": "SOPORTE DE MOTOR (LADO IZQUIERDO) TRACKER (CAJA MANUAL)",
+    "originales": [
+      "25947935"
+    ],
+    "rubro": "SOPMOTOR",
+    "rubro_titulo": "SOPORTES DE MOTOR Y CAJA",
+    "vinculos": [
+      [
+        "CHEVROLET",
+        "TRACKER"
+      ]
+    ]
+  },
+  "7203RG": {
+    "descripcion": "SOPORTE DE MOTOR (LADO IZQ) SPIN, COBALT, SONIC, PRISMA, O",
+    "originales": [
+      "25947935"
+    ],
+    "rubro": "SOPMOTOR",
+    "rubro_titulo": "SOPORTES DE MOTOR Y CAJA",
+    "vinculos": [
+      [
+        "CHEVROLET",
+        "COBALT"
+      ],
+      [
+        "CHEVROLET",
+        "ONIX"
+      ],
+      [
+        "CHEVROLET",
+        "PRISMA"
+      ],
+      [
+        "CHEVROLET",
+        "SONIC"
+      ],
+      [
+        "CHEVROLET",
+        "SPIN"
       ]
     ]
   },
