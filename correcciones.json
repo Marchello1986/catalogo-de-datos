@@ -2259,6 +2259,18 @@
       ]
     ]
   },
+  "1119SA": {
+    "descripcion": "SOPORTE CARDAB TAUNUS",
+    "originales": [],
+    "rubro": "SOPMOTOR",
+    "rubro_titulo": "SOPORTES DE MOTOR Y CAJA",
+    "vinculos": [
+      [
+        "FORD",
+        "Taunus"
+      ]
+    ]
+  },
   "1124RG": {
     "descripcion": "Soporte delantero de motor (no hidráulico) Sierra 1.6 con aire y Sierra 2.3 con aire",
     "originales": [
