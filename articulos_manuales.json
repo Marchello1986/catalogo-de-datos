@@ -4,5 +4,11 @@
     "rubro": "VARIOSGMT",
     "rubro_titulo": "VARIOS GOMAMETAL",
     "costo": 0.01
+  },
+  "9998": {
+    "artprov": "0001",
+    "rubro": "SOPMOTOR",
+    "rubro_titulo": "SOPORTES DE MOTOR Y CAJA",
+    "costo": 0.0
   }
 }
