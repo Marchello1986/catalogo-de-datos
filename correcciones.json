@@ -1435,6 +1435,18 @@
       ]
     ]
   },
+  "10603": {
+    "descripcion": "SOPORTE MOTOR DELANTERO CAMION",
+    "originales": [],
+    "rubro": "SOPMOTOR",
+    "rubro_titulo": "SOPORTES DE MOTOR Y CAJA",
+    "vinculos": [
+      [
+        "DODGE-VW",
+        "Camion"
+      ]
+    ]
+  },
   "10603RG": {
     "descripcion": "Soporte delantero de motor Júpiter. h 65 mm.",
     "originales": [
@@ -2758,6 +2770,26 @@
       ]
     ]
   },
+  "11319": {
+    "descripcion": "FUELLE LADO CAJA NISSAN SENTRA",
+    "originales": [],
+    "rubro": "FUELHOMO",
+    "rubro_titulo": "FUELLES  DE TRANSMISION Y DIRECCION",
+    "vinculos": [
+      [
+        "NISSAN",
+        "SENTRA"
+      ],
+      [
+        "RENAULT",
+        "Fluence"
+      ],
+      [
+        "PEUGEOT",
+        "206"
+      ]
+    ]
+  },
   "1131RG": {
     "descripcion": "Soporte trasero de motor lado izquierdo Escort",
     "originales": [
@@ -2900,6 +2932,22 @@
       ]
     ]
   },
+  "1137": {
+    "descripcion": "SOPORTE MOTOR LATERAL IZQ. Y DER. F-100/ CON PERKINS",
+    "originales": [],
+    "rubro": "SOPMOTOR",
+    "rubro_titulo": "SOPORTES DE MOTOR Y CAJA",
+    "vinculos": [
+      [
+        "FORD",
+        "Pick-up"
+      ],
+      [
+        "PERKINS",
+        "PERKINS"
+      ]
+    ]
+  },
   "1137RG": {
     "descripcion": "Soporte delantero de motor pick-up y camiones con motor Perkins",
     "originales": [
@@ -2949,6 +2997,214 @@
       ]
     ]
   },
+  "1141": {
+    "descripcion": "SOPORTE CABINA SUP F 100 M/V",
+    "originales": [],
+    "rubro": "SOPCABINA",
+    "rubro_titulo": "SOPORTES DE CABINA",
+    "vinculos": [
+      [
+        "FORD",
+        "Pick-up"
+      ]
+    ]
+  },
+  "1142": {
+    "descripcion": "SOPORTE CABINA CUADRADO DE F 100 Y RASTR",
+    "originales": [],
+    "rubro": "SOPCABINA",
+    "rubro_titulo": "SOPORTES DE CABINA",
+    "vinculos": [
+      [
+        "FORD",
+        "Pick-up"
+      ]
+    ]
+  },
+  "1143": {
+    "descripcion": "SOPORTE CABINA GOMA SOLA CHICO",
+    "originales": [],
+    "rubro": "SOPCABINA",
+    "rubro_titulo": "SOPORTES DE CABINA",
+    "vinculos": [
+      [
+        "FORD",
+        "Pick-up"
+      ]
+    ]
+  },
+  "1144": {
+    "descripcion": "SOPORTE CABINA GOMA SOLA MEDIANO",
+    "originales": [],
+    "rubro": "SOPCABINA",
+    "rubro_titulo": "SOPORTES DE CABINA",
+    "vinculos": [
+      [
+        "FORD",
+        "Pick-up"
+      ]
+    ]
+  },
+  "1145": {
+    "descripcion": "SOPORTE CABINA GOMA SOLA  GARNDE",
+    "originales": [],
+    "rubro": "SOPCABINA",
+    "rubro_titulo": "SOPORTES DE CABINA",
+    "vinculos": [
+      [
+        "FORD",
+        "Pick-up"
+      ]
+    ]
+  },
+  "1146": {
+    "descripcion": "SOPORTE CABINA TRASERO F 100 M/V",
+    "originales": [],
+    "rubro": "SOPCABINA",
+    "rubro_titulo": "SOPORTES DE CABINA",
+    "vinculos": [
+      [
+        "FORD",
+        "Pick-up"
+      ]
+    ]
+  },
+  "1147": {
+    "descripcion": "SOPORTE CABINA DELANTERO F 100 M/V",
+    "originales": [],
+    "rubro": "SOPCABINA",
+    "rubro_titulo": "SOPORTES DE CABINA",
+    "vinculos": [
+      [
+        "FORD",
+        "Pick-up"
+      ]
+    ]
+  },
+  "1148": {
+    "descripcion": "SOPORTE CABINA  TRASERO F 100 73/80",
+    "originales": [],
+    "rubro": "SOPCABINA",
+    "rubro_titulo": "SOPORTES DE CABINA",
+    "vinculos": [
+      [
+        "FORD",
+        "Pick-up"
+      ]
+    ]
+  },
+  "1149": {
+    "descripcion": "SOPORTE CABINA  DELANTERO F 100 73/80",
+    "originales": [],
+    "rubro": "SOPCABINA",
+    "rubro_titulo": "SOPORTES DE CABINA",
+    "vinculos": [
+      [
+        "FORD",
+        "Pick-up"
+      ]
+    ]
+  },
+  "1150": {
+    "descripcion": "SOPORTE CABINA TROMPA F 100 73/80",
+    "originales": [],
+    "rubro": "SOPCABINA",
+    "rubro_titulo": "SOPORTES DE CABINA",
+    "vinculos": [
+      [
+        "FORD",
+        "Pick-up"
+      ]
+    ]
+  },
+  "1151": {
+    "descripcion": "SOPORTE CABINA TROMPA F 100 81//",
+    "originales": [],
+    "rubro": "SOPCABINA",
+    "rubro_titulo": "SOPORTES DE CABINA",
+    "vinculos": [
+      [
+        "FORD",
+        "Pick-up"
+      ]
+    ]
+  },
+  "1152": {
+    "descripcion": "SOPORTE CABINA DELANTERO F 100 81//",
+    "originales": [],
+    "rubro": "SOPCABINA",
+    "rubro_titulo": "SOPORTES DE CABINA",
+    "vinculos": [
+      [
+        "FORD",
+        "Pick-up"
+      ]
+    ]
+  },
+  "1153": {
+    "descripcion": "SOPORTE CABINA TRASERO  F 100 81//",
+    "originales": [],
+    "rubro": "SOPCABINA",
+    "rubro_titulo": "SOPORTES DE CABINA",
+    "vinculos": [
+      [
+        "FORD",
+        "Pick-up"
+      ]
+    ]
+  },
+  "1155": {
+    "descripcion": "SOPORTE SUPERIOR CABINA F-7000,",
+    "originales": [],
+    "rubro": "SOPCABINA",
+    "rubro_titulo": "SOPORTES DE CABINA",
+    "vinculos": [
+      [
+        "FORD",
+        "Pick-up"
+      ],
+      [
+        "FORD",
+        "Camion"
+      ]
+    ]
+  },
+  "1156": {
+    "descripcion": "SOPORTE TORMPA RADIADOR CAMION 3 PIEZAS",
+    "originales": [],
+    "rubro": "SOPCABINA",
+    "rubro_titulo": "SOPORTES DE CABINA",
+    "vinculos": [
+      [
+        "FORD",
+        "Camion"
+      ]
+    ]
+  },
+  "1157": {
+    "descripcion": "SOPORTE INFERIOR CABINA F-7000,",
+    "originales": [],
+    "rubro": "SOPCABINA",
+    "rubro_titulo": "SOPORTES DE CABINA",
+    "vinculos": [
+      [
+        "FORD",
+        "Camion"
+      ]
+    ]
+  },
+  "1158": {
+    "descripcion": "SOPORTE CABINA CAMIÓN",
+    "originales": [],
+    "rubro": "SOPCABINA",
+    "rubro_titulo": "SOPORTES DE CABINA",
+    "vinculos": [
+      [
+        "FORD",
+        "Camion"
+      ]
+    ]
+  },
   "1164RG": {
     "descripcion": "Soporte delantero de motor Perkins 6-354, camiones Ford F 600, F 700, F 7000 y camiones Dodge",
     "originales": [
@@ -2958,6 +3214,50 @@
       [
         "PERKINS",
         "PERKINS"
+      ]
+    ]
+  },
+  "1165": {
+    "descripcion": "SOPORTE INFERIOR PICK-UP F-100",
+    "originales": [],
+    "rubro": "SOPMOTOR",
+    "rubro_titulo": "SOPORTES DE MOTOR Y CAJA",
+    "vinculos": [
+      [
+        "FORD",
+        "Camion"
+      ],
+      [
+        "FORD",
+        "Pick-up"
+      ]
+    ]
+  },
+  "1165SA": {
+    "descripcion": "SOPORTE INFERIOR PICK-UP F-100",
+    "originales": [],
+    "rubro": "SOPMOTOR",
+    "rubro_titulo": "SOPORTES DE MOTOR Y CAJA",
+    "vinculos": [
+      [
+        "FORD",
+        "Pick-up"
+      ],
+      [
+        "FORD",
+        "Camion"
+      ]
+    ]
+  },
+  "1166": {
+    "descripcion": "SOPORTE MOTOR INFERIOR DELANTERO Y TRASERO",
+    "originales": [],
+    "rubro": "SOPMOTOR",
+    "rubro_titulo": "SOPORTES DE MOTOR Y CAJA",
+    "vinculos": [
+      [
+        "FORD",
+        "Camion"
       ]
     ]
   },
@@ -2978,6 +3278,30 @@
     "originales": [
       "CITT6068C"
     ],
+    "vinculos": [
+      [
+        "FORD",
+        "Camion"
+      ]
+    ]
+  },
+  "1168": {
+    "descripcion": "SOPORTE AISLADOR TRASERO CAJA F-100/M/PE",
+    "originales": [],
+    "rubro": "SOPMOTOR",
+    "rubro_titulo": "SOPORTES DE MOTOR Y CAJA",
+    "vinculos": [
+      [
+        "FORD",
+        "Camion"
+      ]
+    ]
+  },
+  "1168SA": {
+    "descripcion": "SOPORTE AISLADOR TRASERO CAJA F-100/M/PE",
+    "originales": [],
+    "rubro": "SOPMOTOR",
+    "rubro_titulo": "SOPORTES DE MOTOR Y CAJA",
     "vinculos": [
       [
         "FORD",
@@ -3591,6 +3915,18 @@
       ]
     ]
   },
+  "1207": {
+    "descripcion": "TOPE DE ELASTICO DELANTERO FALCON",
+    "originales": [],
+    "rubro": "VARIOSGMT",
+    "rubro_titulo": "VARIOS GOMAMETAL",
+    "vinculos": [
+      [
+        "FORD",
+        "Falcon"
+      ]
+    ]
+  },
   "1207RG": {
     "descripcion": "Soporte de motor (lado derecho) Focus II diesel",
     "originales": [
@@ -3648,6 +3984,72 @@
       [
         "FORD",
         "Fiesta/Courier"
+      ]
+    ]
+  },
+  "1218": {
+    "descripcion": "TOPE SUSP F100 66/92",
+    "originales": [],
+    "rubro": "TOPSUS",
+    "rubro_titulo": "TOPES DE SUSPENSION Y AMORTIGUADORES",
+    "vinculos": [
+      [
+        "FORD",
+        "Pick-up"
+      ]
+    ]
+  },
+  "1219": {
+    "descripcion": "SOPORTE. CABINA PTE DELANTERA RANGER 2012/....",
+    "originales": [],
+    "rubro": "SOPCABINA",
+    "rubro_titulo": "SOPORTES DE CABINA",
+    "vinculos": [
+      [
+        "FORD",
+        "Ranger"
+      ]
+    ]
+  },
+  "1220": {
+    "descripcion": "SOPORTE. CABINA PTE TRASERA RANGER 2012/....",
+    "originales": [],
+    "rubro": "SOPCABINA",
+    "rubro_titulo": "SOPORTES DE CABINA",
+    "vinculos": [
+      [
+        "FORD",
+        "Ranger"
+      ]
+    ]
+  },
+  "1221": {
+    "descripcion": "SOPORTE. CABINA PTE TRASERA RANGER 2012/...",
+    "originales": [],
+    "rubro": "SOPCABINA",
+    "rubro_titulo": "SOPORTES DE CABINA",
+    "vinculos": [
+      [
+        "FORD",
+        "Ranger"
+      ]
+    ]
+  },
+  "1223PH": {
+    "descripcion": "SOPORTE DE MOTOR  ECOSPORT - KA MOTOR DRAGON TRAS",
+    "originales": [
+      "J7BZ-6068-A"
+    ],
+    "rubro": "SOPMOTOR",
+    "rubro_titulo": "SOPORTES DE MOTOR Y CAJA",
+    "vinculos": [
+      [
+        "FORD",
+        "Ecosport"
+      ],
+      [
+        "FORD",
+        "KA"
       ]
     ]
   },
@@ -3904,6 +4306,18 @@
     "originales": [
       "6101700"
     ],
+    "vinculos": [
+      [
+        "FORD",
+        "Sierra"
+      ]
+    ]
+  },
+  "1308": {
+    "descripcion": "FUELLE DIR. FORD  SIERRA   MECANICA IZQ - DER",
+    "originales": [],
+    "rubro": "FUELHOMO",
+    "rubro_titulo": "FUELLES  DE TRANSMISION Y DIRECCION",
     "vinculos": [
       [
         "FORD",
@@ -4814,6 +5228,18 @@
       [
         "FORD",
         "S-MAX"
+      ]
+    ]
+  },
+  "1335": {
+    "descripcion": "REPARACION FORD RANGER  (96-12) - (CON CHAPA) CARD",
+    "originales": [],
+    "rubro": "FUELHOMO",
+    "rubro_titulo": "FUELLES  DE TRANSMISION Y DIRECCION",
+    "vinculos": [
+      [
+        "FORD",
+        "RANGER"
       ]
     ]
   },
